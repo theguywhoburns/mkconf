@@ -1,5 +1,4 @@
 -include package-burner.mk
-
 # This is for testing
 
 $(call find-package, glfw3)
